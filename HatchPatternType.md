@@ -1,0 +1,8 @@
+# HatchPatternType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

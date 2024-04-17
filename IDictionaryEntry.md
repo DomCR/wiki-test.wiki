@@ -1,0 +1,8 @@
+# IDictionaryEntry
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

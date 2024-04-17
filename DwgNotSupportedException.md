@@ -1,0 +1,8 @@
+# DwgNotSupportedException
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

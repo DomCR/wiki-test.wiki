@@ -1,0 +1,8 @@
+# LinetypeShapeFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

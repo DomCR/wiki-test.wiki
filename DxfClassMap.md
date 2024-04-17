@@ -1,0 +1,8 @@
+# DxfClassMap
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

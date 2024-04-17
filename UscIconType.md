@@ -1,0 +1,8 @@
+# UscIconType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

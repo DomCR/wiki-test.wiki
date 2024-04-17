@@ -1,0 +1,8 @@
+# OrthographicType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

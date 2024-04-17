@@ -1,0 +1,8 @@
+# BlockTypeFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

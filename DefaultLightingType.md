@@ -1,0 +1,8 @@
+# DefaultLightingType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

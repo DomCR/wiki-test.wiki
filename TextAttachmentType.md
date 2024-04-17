@@ -1,0 +1,8 @@
+# TextAttachmentType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

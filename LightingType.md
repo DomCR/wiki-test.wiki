@@ -1,0 +1,8 @@
+# LightingType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

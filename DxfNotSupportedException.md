@@ -1,0 +1,8 @@
+# DxfNotSupportedException
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# DimensionTextVerticalAlignment
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

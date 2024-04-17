@@ -1,0 +1,8 @@
+# ShadePlotMode
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

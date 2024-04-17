@@ -1,0 +1,8 @@
+# AttachmentPointType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# BlockContentConnectionType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

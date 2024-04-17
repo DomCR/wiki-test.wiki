@@ -1,0 +1,8 @@
+# SplineType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

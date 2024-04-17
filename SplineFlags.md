@@ -1,0 +1,8 @@
+# SplineFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

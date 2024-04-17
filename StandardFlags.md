@@ -1,0 +1,8 @@
+# StandardFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

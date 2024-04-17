@@ -1,0 +1,8 @@
+# TextAttachmentDirectionType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# VertexFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

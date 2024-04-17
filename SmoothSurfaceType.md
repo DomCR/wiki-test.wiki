@@ -1,0 +1,8 @@
+# SmoothSurfaceType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# ShadePlotResolutionMode
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

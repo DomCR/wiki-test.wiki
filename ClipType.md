@@ -1,0 +1,8 @@
+# ClipType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

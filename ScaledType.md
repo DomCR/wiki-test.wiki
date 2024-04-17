@@ -1,0 +1,8 @@
+# ScaledType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

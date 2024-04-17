@@ -1,0 +1,8 @@
+# DrawingDirectionType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

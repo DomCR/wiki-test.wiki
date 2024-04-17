@@ -1,0 +1,8 @@
+# FaceLightingQualityType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

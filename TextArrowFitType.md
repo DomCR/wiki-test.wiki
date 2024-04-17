@@ -1,0 +1,8 @@
+# TextArrowFitType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

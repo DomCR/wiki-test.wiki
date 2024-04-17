@@ -1,0 +1,8 @@
+# ShadeEdgeType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

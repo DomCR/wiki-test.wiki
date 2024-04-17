@@ -1,0 +1,8 @@
+# TextAngleType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

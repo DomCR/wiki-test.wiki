@@ -1,0 +1,8 @@
+# LineweightType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

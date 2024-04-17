@@ -1,0 +1,8 @@
+# CadReaderBase
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

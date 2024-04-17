@@ -1,0 +1,8 @@
+# NotificationType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# FaceLightingModelType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

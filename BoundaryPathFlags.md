@@ -1,0 +1,8 @@
+# BoundaryPathFlags
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

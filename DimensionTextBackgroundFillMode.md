@@ -1,0 +1,8 @@
+# DimensionTextBackgroundFillMode
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

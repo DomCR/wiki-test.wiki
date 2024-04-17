@@ -1,0 +1,8 @@
+# AttributeType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

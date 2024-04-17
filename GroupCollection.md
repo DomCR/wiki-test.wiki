@@ -1,0 +1,8 @@
+# GroupCollection
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

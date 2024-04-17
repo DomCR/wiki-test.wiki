@@ -1,0 +1,8 @@
+# ExtendedDataDictionary
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

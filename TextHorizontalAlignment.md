@@ -1,0 +1,8 @@
+# TextHorizontalAlignment
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

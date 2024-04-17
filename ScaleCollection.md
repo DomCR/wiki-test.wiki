@@ -1,0 +1,8 @@
+# ScaleCollection
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# PlotType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

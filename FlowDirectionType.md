@@ -1,0 +1,8 @@
+# FlowDirectionType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

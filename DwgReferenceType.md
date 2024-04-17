@@ -1,0 +1,8 @@
+# DwgReferenceType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

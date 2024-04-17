@@ -1,0 +1,8 @@
+# GroupCodeValueType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

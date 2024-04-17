@@ -1,0 +1,8 @@
+# VerticalAlignmentType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

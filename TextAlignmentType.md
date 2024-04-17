@@ -1,0 +1,8 @@
+# TextAlignmentType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

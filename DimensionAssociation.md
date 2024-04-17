@@ -1,0 +1,8 @@
+# DimensionAssociation
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

@@ -1,0 +1,8 @@
+# LineSpacingStyleType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

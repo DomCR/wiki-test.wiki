@@ -1,0 +1,8 @@
+# LeaderCreationType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+

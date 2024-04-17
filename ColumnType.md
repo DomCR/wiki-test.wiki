@@ -1,0 +1,8 @@
+# ColumnType
+
+
+## Properties
+
+| Name | Summary | 
+| :- | :- | 
+
